@@ -32,6 +32,7 @@
 
 These games are similar to Sokoban primarily because they involve grid-based movement, pushing objects to specific locations, and solving increasingly complex puzzles that require logical thinking and spatial reasoning.
 
+
 ### Market Positioning
 
 * Awards: None
