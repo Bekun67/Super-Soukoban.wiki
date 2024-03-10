@@ -27,6 +27,25 @@ The only official art that we have managed to find was the game's cover and back
 
 # Sprites
 
+Now we are going to showcase all the sprites of the main character, because the ones of the UI have already been covered, and the ones for the tiles will appear in the next point.
+
+The main character can move in four directions, up, down, left and right, even though these last two share the same sprites but mirrored. You can see them here.
+
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/lado.png?raw=true)
+
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/arriba.png?raw=true)
+
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/abajo.png?raw=true)
+
+The character can also push the boxes, and when he does it he gets new sprites, now with the arms extended. He also can push in the same directions and you can see the sprites here:
+
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/empujar-lado.png?raw=true)
+
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/empujar-arriba.png?raw=true)
+
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/empujar-abajo.png?raw=true)
+
+
 # Level art
 
 Due to the fact that all the levels stand out for using the same sprites, it is not possible to make an artistic study of each one of them, so those sprites that can be observed in each level will be commented on their own: 
