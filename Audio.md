@@ -68,6 +68,60 @@ With this last track we have covered the entire OST and its 10 songs. We also do
 
 # Music
 
+[Opening - 00:38](https://github.com/Bekun67/Super-Soukoban/blob/main/Opening.ogg)
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/Captura%20de%20pantalla%202024-03-10%20135935.png?raw=true)
+[Title Screen - 05:14](https://github.com/Bekun67/Super-Soukoban/blob/main/Title%20Screen.ogg)
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/menu.png?raw=true)
+[Stage Select & Vs. Mode - 01:21](https://github.com/Bekun67/Super-Soukoban/blob/main/Stage%20Select%20%26%20Vs%20Mode.ogg)
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/Captura%20de%20pantalla%202024-03-10%20021452.png?raw=true)
+[Physical Labor - 02:20](https://github.com/Bekun67/Super-Soukoban/blob/main/Physical%20Labor.ogg)
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/Captura%20de%20pantalla%202024-03-10%20165841.png?raw=true)
+[Hard Labor - 01:48](https://github.com/Bekun67/Super-Soukoban/blob/main/Hard%20Labor.ogg)
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/Captura%20de%20pantalla%202024-03-10%20135818.png?raw=true)
+[Stage Editor - 01:46](https://github.com/Bekun67/Super-Soukoban/blob/main/Stage%20Editor.ogg)
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/Captura%20de%20pantalla%202024-03-10%20135846.png?raw=true)
+[Stage Complete - 00:35](https://github.com/Bekun67/Super-Soukoban/blob/main/Stage%20Complete.ogg)
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/Captura%20de%20pantalla%202024-03-10%20125538.png?raw=true)
+[Failure - 00:05](https://github.com/Bekun67/Super-Soukoban/blob/main/Failure.ogg)
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/Captura%20de%20pantalla%202024-03-10%20124757.png?raw=true)
+
+[Staff Roll - 05:42](https://github.com/Bekun67/Super-Soukoban/blob/main/Staff%20Roll.ogg)
+
+[Unused Song - 01:24](https://github.com/Bekun67/Super-Soukoban/blob/main/Unused%20Song.ogg)
+
+
 # SFX
 
+[Ding SFX](https://github.com/Bekun67/Super-Soukoban/blob/main/Ding.wav):
+When you move across the different options inside a menu.
+
+[Transition SFX](https://github.com/Bekun67/Super-Soukoban/blob/main/Transition.wav):
+When you change screens, like entering a level or going back yo the menu.
+
+[Open Menu](https://github.com/Bekun67/Super-Soukoban/blob/main/Open-menu.wav)
+When you open the pause menu inside a level.
+
+
 # Links
+
+### General Audio
+
+* OST information:
+
+[YouTube video by ЯKAPUT with all of the OST](https://youtu.be/j2QS1525FkM?si=7l6WJ8z6_Q0mZ2px)
+
+[OST music archive in SNESmusic](http://snesmusic.org/v2/profile.php?selected=15055&profile=set)
+
+
+### Music:
+
+* Music downloading:
+
+[Recorded and extracted from the same YouTube video](https://youtu.be/j2QS1525FkM?si=7l6WJ8z6_Q0mZ2px)
+
+
+### SFX:
+
+* SFX extraction:
+
+[Recorded and extracted from the playable version of the game in RetroGames](https://www.retrogames.cc/snes-games/super-soukoban-japan.html)
