@@ -14,6 +14,7 @@ When starting the game, the first thing the player will encounter is the intro a
 After that animation the user will find the start screen, where he will find the following options:
 
 ![](https://github.com/Bekun67/Super-Soukoban/blob/main/titulo.png?raw=true)
+
 ![](https://github.com/Bekun67/Super-Soukoban/blob/main/select.png?raw=true)
 
 [Example of the whole main menu](https://github.com/Bekun67/Super-Soukoban/blob/main/menu.png?raw=true)
