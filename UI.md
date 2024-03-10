@@ -120,7 +120,7 @@ The box has a subtle transparency but this will be added in the recreation as th
 
 # Sprite Sheet of all the UI elements
 
-![](https://github.com/Bekun67/Super-Soukoban/blob/main/spritesheet%20ui.png?raw=true)
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/spritesheet%20ui%20bien.png?raw=true)
 
 
 # Links
