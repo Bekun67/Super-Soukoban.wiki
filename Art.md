@@ -29,4 +29,24 @@ The only official art that we have managed to find was the game's cover and back
 
 # Level art
 
+Due to the fact that all the levels stand out for using the same sprites, it is not possible to make an artistic study of each one of them, so those sprites that can be observed in each level will be commented on their own: 
+
+### The box
+
+The box's sprite is one of only sprites (other than the player's) that show a change, changing color when the player places it on top of one of the pink dots. With a simple yet expressive design, the boxes are represented with bright colors and sharp outlines, making them easily distinguishable in the game environment. 
+
+### Walls
+
+These sprites also feature two variations; that of the walls that are used for the corners or sides and those that are used for the bottom and top. With clean lines and a basic color palette, these sprites create a sense of structure and solidity in the game environment. 
+
+### The floor
+
+In the spritesheet there are 2 types of floors, the one that is used for the interior part of the warehouse, indicating (with part of the walls) the part through which the player can change. The orange floor is the one on the outside, it cannot be stepped on by the user. While they may seem simple compared to other, flashier elements of the game, floor sprites play a critical role in providing a neutral canvas on which each level's challenges unfold.
+
+### The goal
+
+This one is represented with an eye-catching color that stands out against the gray ground. 
+
+
+
 # Links
