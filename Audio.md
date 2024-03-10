@@ -106,22 +106,22 @@ When you open the pause menu inside a level.
 
 ### General Audio
 
-* OST information:
+* OST information
 
 [YouTube video by ЯKAPUT with all of the OST](https://youtu.be/j2QS1525FkM?si=7l6WJ8z6_Q0mZ2px)
 
 [OST music archive in SNESmusic](http://snesmusic.org/v2/profile.php?selected=15055&profile=set)
 
 
-### Music:
+### Music
 
-* Music downloading:
+* Music downloading
 
 [Recorded and extracted from the same YouTube video](https://youtu.be/j2QS1525FkM?si=7l6WJ8z6_Q0mZ2px)
 
 
-### SFX:
+### SFX
 
-* SFX extraction:
+* SFX extraction
 
 [Recorded and extracted from the playable version of the game in RetroGames](https://www.retrogames.cc/snes-games/super-soukoban-japan.html)
