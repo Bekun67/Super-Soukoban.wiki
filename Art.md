@@ -55,3 +55,11 @@ Here you can take a look at the tiles that we have talked about, and the ones th
 
 
 # Links
+
+### Mood analysis
+
+* Photos of the cover / and back-cover of the game
+
+[]()
+
+[Back-Cover from TheGamesDB](https://cdn.thegamesdb.net/images/original/boxart/back/27492-1.jpg)
