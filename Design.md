@@ -92,7 +92,7 @@ To sum up these eight levels are pretty varied and feature different mechanics t
 * Crates: These are the main objects the player interacts with. Crates must be pushed to designated target locations (usually marked by squares) to complete each level.
 
 * Walls: Static objects that act as barriers, restricting the movement of both the player character and crates.
-Target Locations: Squares or tiles where crates must be pushed to in order to complete the level.
+* Target Locations: Squares or tiles where crates must be pushed to in order to complete the level.
 
 
 ### Game Rules:
@@ -107,7 +107,7 @@ Target Locations: Squares or tiles where crates must be pushed to in order to co
 ### Controller Objects:
 
 * Input Controller: This object processes player input, allowing the player character to move in response to keyboard or controller commands.
-Collision Detector: Responsible for detecting collisions between the player character, crates, walls, and other objects to ensure that movements adhere to the game's rules.
+* Collision Detector: Responsible for detecting collisions between the player character, crates, walls, and other objects to ensure that movements adhere to the game's rules.
 
 Events:
 
