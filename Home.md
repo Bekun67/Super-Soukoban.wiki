@@ -18,7 +18,7 @@ Art/Design
 
 # Group Photo
 
-![](https://github.com/Bekun67/Super-Soukoban/blob/main/foto.jpg?raw=true)
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/la%20foto%20chula.jpg)
 
 # Sections Index
 
