@@ -86,5 +86,23 @@ Super Sokoban is compatible with a variety of platforms, including desktop compu
 
 # History of the game
 
+### Original Creators: Sokoban was created by the Japanese game designer Hiroyuki Imabayashi and was first published by Thinking Rabbit in 1982.
+
+### Release Date: The original version of Sokoban was released in 1982 for the NEC PC-8801, a popular Japanese personal computer at the time.
+
+### Hardware: Sokoban was initially developed for the NEC PC-8801, but it quickly spread to various other platforms, including other personal computers like the IBM PC, as well as gaming consoles and handheld devices over the years. Its simple graphics and gameplay mechanics made it suitable for a wide range of hardware platforms.
+
+### History of Versions: Sokoban has seen numerous versions and adaptations since its original release in 1982. Some notable milestones include:
+
+* Sokoban 2: Released in 1984, this version introduced new levels and challenges to the game.
+* Sokoban Perfect: Released in 1986, this version featured additional levels and refined gameplay mechanics.
+* Sokoban Revenge: Released in 1988, this version offered more complex puzzles and increased difficulty.
+* Sokoban 3D: Released in the early 1990s, this version added a third dimension to the gameplay, allowing players to solve puzzles in a 3D environment.
+
+### Various Ports and Adaptations: Sokoban has been ported to numerous platforms over the years, including home gaming consoles, handheld devices, and modern computing platforms. 
+
+Sokoban's simple yet challenging gameplay mechanics have ensured its enduring popularity over the years. It has become a classic puzzle game enjoyed by players of all ages across the globe, and its influence can be seen in countless other puzzle games that followed.
+
+
 # Links
 
