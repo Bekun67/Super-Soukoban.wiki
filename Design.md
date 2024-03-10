@@ -152,3 +152,36 @@ Buttons: Gamepad buttons can be mapped to actions such as pushing crates, undoin
 
 
 # Links
+
+### Narrative structure
+
+* Screenshots of the intro
+
+[From video by JustPlayGames on YouTube](https://youtu.be/bJ3RTBAOiVw?si=u4mGQFGfGddD4f4x)
+
+
+### Analysis of each level
+
+* Screenshots
+
+[From playable version of the game in browser RetroGames](https://www.retrogames.cc/snes-games/super-soukoban-japan.html)
+
+
+### Gameplay
+
+* Information about the gameplay
+
+[From playable version of the game in browser RetroGames](https://www.retrogames.cc/snes-games/super-soukoban-japan.html)
+
+
+### Controls
+
+* Guide of controls of sokoban games
+
+[Sokoban Online](https://www.sokobanonline.com/help/how-to-play)
+
+[Sokoban Online](https://www.sokobanonline.com/play/tutorials)
+
+[Sokoplayer](http://sokoban.ws/sokoplayer/SokoPlayer_HTML5_en.php)
+
+We also used the playable version of the game to learn about the controls
