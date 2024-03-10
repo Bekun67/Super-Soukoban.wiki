@@ -4,3 +4,13 @@ Players navigate through a series of increasingly complex levels, pushing crates
 ![](https://raw.githubusercontent.com/Bekun67/Super-Soukoban/main/menu.png)
 
 ![](https://github.com/Bekun67/Super-Soukoban/blob/main/example-level.png?raw=true)
+
+# Team Members
+## [Isaac Ramírez](https://github.com/Bekun67)
+Code
+
+Management
+## [Clara Rodríguez](https://github.com/Kopeke4)
+Q&A
+
+Art/Design
