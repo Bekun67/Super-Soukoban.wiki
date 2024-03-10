@@ -4,7 +4,7 @@
 
 [Sprites](https://github.com/Bekun67/Super-Soukoban/wiki/Art#sprites)
 
-[Level Art]()
+[Level Art](https://github.com/Bekun67/Super-Soukoban/wiki/Art#level-art)
 
 [Links](https://github.com/Bekun67/Super-Soukoban/wiki/Art#links)
 
