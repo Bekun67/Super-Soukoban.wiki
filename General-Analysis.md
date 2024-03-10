@@ -129,3 +129,45 @@ Sokoban's simple yet challenging gameplay mechanics have ensured its enduring po
 
 # Links
 
+### General analysis
+
+* Info about Super Soukoban: 
+
+[Giantbomb](https://www.giantbomb.com/super-soukoban/3030-46088/)
+
+[Review by Jaspertine in Gamefaqs](https://gamefaqs.gamespot.com/snes/570904-super-soukoban/reviews/120621)
+
+* Info about the first Sokoban 
+
+[Giantbomb](https://www.giantbomb.com/sokoban/3030-17545/)
+
+
+### Similar games
+
+* Info about similar games
+
+[Giantbomb](https://www.giantbomb.com/sokoban/3030-17545/similar-games/)
+
+[Rawg.io](https://rawg.io/games/sokoban-land-dx/suggestions)
+
+[Libregamewiki](https://libregamewiki.org/Sokoban-style_games)
+
+[Alternativeto](https://alternativeto.net/software/sokoban-/)
+
+
+### Market positioning
+
+* Info about other versions
+
+[Kiddle](https://kids.kiddle.co/Sokoban)
+
+[Wikipedia](https://es.wikipedia.org/wiki/Sokoban)
+
+
+### Technical profile
+
+* Info about the technical profile
+
+[Gamefaqs](https://gamefaqs.gamespot.com/snes/570904-super-soukoban/faqs/51268)
+
+[Wikibooks](https://en.wikibooks.org/wiki/Super_NES_Programming/SNES_Specs)
