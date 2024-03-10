@@ -18,6 +18,12 @@ Going back to the short animated introduction of the game, it stands out for its
 
 Although the game may not fall under the term of science fiction, the situation in which the protagonist finds himself is quite strange.
 
+The only official art that we have managed to find was the game's cover and back-cover, which both communicate the different attributes that we have talked about before.
+
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/portada.png?raw=true)
+
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/contraportada.jpg?raw=true)
+
 
 # Sprites
 
