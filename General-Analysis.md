@@ -71,7 +71,7 @@ Storage: The game itself is small in size, usually taking up less than 100MB of 
 
 * Resolution:
 
-The original resolution of Super Sokoban may vary depending on the platform and version. However, it typically runs in low to moderate resolutions, such as 640x480 or 800x600 pixels. These resolutions are common for older games and ensure compatibility with a wide range of hardware.
+The original Sokoban screen size is 32x20, because the original Super Soukoban release was made for the SNES it can be said that the minimum resolution is one between 256x224 and 512x448.
 
 
 * FPS (Frames Per Second):
