@@ -82,9 +82,9 @@ To sum up these eight levels are pretty varied and feature different mechanics t
 
 ### Player Character:
 
-The player character is typically represented as a worker or a character capable of pushing crates.
-The player can move the character in four directions: up, down, left, and right.
-The character can only push one crate at a time and cannot pull them.
+* The player character is typically represented as a worker or a character capable of pushing crates.
+* The player can move the character in four directions: up, down, left, and right.
+* The character can only push one crate at a time and cannot pull them.
 
 
 ### Room Objects:
@@ -97,11 +97,11 @@ Target Locations: Squares or tiles where crates must be pushed to in order to co
 
 ### Game Rules:
 
-The player must navigate through each level, pushing crates onto target locations.
-Crates can only be pushed, not pulled, and cannot be moved diagonally.
-Crates cannot be pushed into walls or other crates, as this would result in the crate becoming stuck and potentially blocking progress.
-Levels are completed when all crates have been successfully pushed onto target locations.
-The player may not surpass the limit of steps implied by each level. If the user does so the level will count as a loss and will be restarted.
+* The player must navigate through each level, pushing crates onto target locations.
+* Crates can only be pushed, not pulled, and cannot be moved diagonally.
+* Crates cannot be pushed into walls or other crates, as this would result in the crate becoming stuck and potentially blocking progress.
+* Levels are completed when all crates have been successfully pushed onto target locations.
+* The player may not surpass the limit of steps implied by each level. If the user does so the level will count as a loss and will be restarted.
 
 
 ### Controller Objects:
