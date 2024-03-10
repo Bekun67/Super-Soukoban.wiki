@@ -65,6 +65,6 @@ Here you can take a look at the tiles that we have talked about, and the ones th
 [Back-Cover from TheGamesDB](https://cdn.thegamesdb.net/images/original/boxart/back/27492-1.jpg)
 
 
-### Sprites and level art
+### Sprites and Level Art
 
 Everything in these pages was analyzed and exported through playing and taking screenshots of the playable version in browsers of the game, in [RetroGames](https://www.retrogames.cc/snes-games/super-soukoban-japan.html) once again.
