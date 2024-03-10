@@ -149,7 +149,7 @@ Undo/Reset: Certain versions of Sokoban may include keyboard shortcuts for undoi
 * Directional Pad (D-pad): Similar to arrow keys on a keyboard, the D-pad on a gamepad can be used to move the player character in different directions.
 
 * Joystick: Some versions of Sokoban may support joystick input for character movement, providing analog control over the player character's motion.
-Buttons: Gamepad buttons can be mapped to actions such as pushing crates, undoing moves, or resetting the level.
+* Buttons: Gamepad buttons can be mapped to actions such as pushing crates, undoing moves, or resetting the level.
 
 
 # Links
