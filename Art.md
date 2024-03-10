@@ -51,7 +51,7 @@ This one is represented with an eye-catching color that stands out against the g
 
 ![](https://github.com/Bekun67/Super-Soukoban/blob/main/tiles.png?raw=true)
 
-Here you can take a look at the tiles that we have talked about, and the ones that will be used in the game to create the levels. In the image you can see, respectively, a box, a piece of wall, a piece of wall shadowed (the black countourn is used in the bottom walls to create a distinction between the wall and the floor), the outer floor, the inside floor, a box that has already reached the goal and, lastly, the goal.
+Here you can take a look at the tiles that we have talked about, and the ones that will be used in the game to create the levels. In the image you can see, respectively, a box, a piece of wall, a piece of wall shadowed (the black countourn is used in the bottom walls to create a between the wall and the floor), the outer floor, the inside floor, a box that has already reached the goal and, lastly, the goal.
 
 
 # Links
