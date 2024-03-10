@@ -22,12 +22,12 @@ Art/Design
 
 # Sections Index
 
-General Analysis
+[General Analysis](https://github.com/Bekun67/Super-Soukoban/wiki/General-Analysis#page-content)
 
-Design
+[Design](https://github.com/Bekun67/Super-Soukoban/wiki/Design#page-content)
 
-UI
+[UI](https://github.com/Bekun67/Super-Soukoban/wiki/UI#page-content)
 
-Audio
+[Audio](https://github.com/Bekun67/Super-Soukoban/wiki/Audio#page-content)
 
-Art
+[Art](https://github.com/Bekun67/Super-Soukoban/wiki/Art#page-content)
