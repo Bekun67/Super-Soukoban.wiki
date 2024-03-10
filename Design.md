@@ -53,6 +53,52 @@ To sum up these eight levels are pretty varied and feature different mechanics t
 
 # Gameplay
 
+### Player Character:
+
+The player character is typically represented as a worker or a character capable of pushing crates.
+The player can move the character in four directions: up, down, left, and right.
+The character can only push one crate at a time and cannot pull them.
+
+
+### Room Objects:
+
+* Crates: These are the main objects the player interacts with. Crates must be pushed to designated target locations (usually marked by squares) to complete each level.
+
+* Walls: Static objects that act as barriers, restricting the movement of both the player character and crates.
+Target Locations: Squares or tiles where crates must be pushed to in order to complete the level.
+
+
+### Game Rules:
+
+The player must navigate through each level, pushing crates onto target locations.
+Crates can only be pushed, not pulled, and cannot be moved diagonally.
+Crates cannot be pushed into walls or other crates, as this would result in the crate becoming stuck and potentially blocking progress.
+Levels are completed when all crates have been successfully pushed onto target locations.
+
+
+### Controller Objects:
+
+* Input Controller: This object processes player input, allowing the player character to move in response to keyboard or controller commands.
+Collision Detector: Responsible for detecting collisions between the player character, crates, walls, and other objects to ensure that movements adhere to the game's rules.
+
+Events:
+
+* Player Movement: When the player presses a directional input, the Input Controller detects this input and initiates movement for the player character.
+
+* Crate Pushing: When the player character moves into a position adjacent to a crate, the Collision Detector checks if the movement is valid. If so, the crate is pushed in the direction of the player's movement.
+
+* Level Completion: When all crates have been pushed onto target locations, the game triggers an event signaling the completion of the level, allowing the player to progress to the next stage.
+
+
+### Actions:
+
+* Move Player Character: This action moves the player character in response to player input.
+
+* Push Crate: This action pushes a crate in response to valid player movement.
+
+* Complete Level: This action signifies the successful completion of a level, allowing the player to advance to the next challenge.
+
+
 # Controls
 
 # Links
