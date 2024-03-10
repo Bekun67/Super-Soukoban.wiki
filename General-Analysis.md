@@ -6,6 +6,8 @@
 
 [History of the game](https://github.com/Bekun67/Super-Soukoban/wiki/General-Analysis#history-of-the-game)
 
+[Links](https://github.com/Bekun67/Super-Soukoban/wiki/General-Analysis#links)
+
 # Genre
 
 # Technical profile
@@ -13,3 +15,4 @@
 # History of the game
 
 ## Links
+
