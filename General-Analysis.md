@@ -12,7 +12,7 @@
 
 ### Similar games
 
-* Berusky: Berusky is a puzzle game where players navigate through maze-like levels, pushing crates to designated spots while avoiding obstacles. Its core gameplay mechanics closely resemble those of Sokoban.
+* [Berusky](https://www.google.com/search?client=opera-gx&q=Berusky&sourceid=opera&ie=UTF-8&oe=UTF-8): Berusky is a puzzle game where players navigate through maze-like levels, pushing crates to designated spots while avoiding obstacles. Its core gameplay mechanics closely resemble those of Sokoban.
 
 * JSoko: JSoko is a Java-based implementation of the classic Sokoban game, offering various levels of difficulty and traditional Sokoban gameplay mechanics, such as pushing crates to specific destinations.
 
