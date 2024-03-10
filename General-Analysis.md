@@ -57,9 +57,9 @@ Super Sokoban, while not necessarily a groundbreaking or revolutionary game in t
 
 * Hardware:
 
-CPU: Super Sokoban can run on a wide range of CPUs, from older models to modern processors. It does not require a high-end CPU.
+- CPU: Super Sokoban can run on a wide range of CPUs, from older models to modern processors. It does not require a high-end CPU.
 
-GPU: The game does not demand a dedicated GPU. Integrated graphics found in most CPUs are sufficient.
+- GPU: The game does not demand a dedicated GPU. Integrated graphics found in most CPUs are sufficient.
 Memory (RAM): A minimum of 2GB of RAM is typically sufficient to run Super Sokoban smoothly. However, more RAM may be beneficial for multitasking or running other applications simultaneously.
 Storage: The game itself is small in size, usually taking up less than 100MB of storage space.
 
