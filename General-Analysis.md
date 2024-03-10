@@ -24,7 +24,7 @@
 
 * [Xye](https://www.google.com/search?client=opera-gx&q=Xye&sourceid=opera&ie=UTF-8&oe=UTF-8): Xye features puzzle-solving elements akin to Sokoban, where players manipulate objects to clear paths and solve levels. Its focus on spatial reasoning and logical thinking aligns with the Sokoban genre.
 
-* [Fish Fillets - Next Generation](https://www.google.com/search?client=opera-gx&q=Fish+Fillets+-+Next+Generation&sourceid=opera&ie=UTF-8&oe=UTF-8) - Next Generation: Although Fish Fillets incorporates additional elements such as character movement and narrative, it includes puzzle-solving mechanics reminiscent of Sokoban, requiring players to maneuver objects to progress through levels.
+* [Fish Fillets - Next Generation](https://www.google.com/search?client=opera-gx&q=Fish+Fillets+-+Next+Generation&sourceid=opera&ie=UTF-8&oe=UTF-8): Although Fish Fillets incorporates additional elements such as character movement and narrative, it includes puzzle-solving mechanics reminiscent of Sokoban, requiring players to maneuver objects to progress through levels.
 
 * [Free Hero Mesh](https://www.google.com/search?client=opera-gx&q=Free+Hero+Mesh&sourceid=opera&ie=UTF-8&oe=UTF-8): Free Hero Mesh likely shares similarities with Sokoban in its puzzle-solving mechanics and level design, challenging players to strategize and maneuver objects to achieve specific goals.
 
