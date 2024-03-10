@@ -101,4 +101,27 @@ Events:
 
 # Controls
 
+### Keyboard Controls:
+
+* Arrow keys: The primary method for controlling the player character's movement. Pressing the up, down, left, or right arrow keys moves the character in the corresponding direction.
+
+* WASD keys: Some versions of the game may allow players to use the WASD keys instead of the arrow keys for movement.
+Undo/Reset: Certain versions of Sokoban may include keyboard shortcuts for undoing moves or resetting the level. For example, pressing the "U" key might undo the last move, while pressing "R" could reset the level entirely.
+
+
+### Mouse Controls:
+
+* Click and Drag: In some versions of Sokoban, players may be able to control the player character's movement by clicking on the screen and dragging in the desired direction. This simulates the pushing motion of the character.
+
+* Point and Click: Alternatively, players may be able to click on the square they want the player character to move to, and the character will automatically pathfind to that location, pushing any crates in the way.
+
+
+### Gamepad Controls:
+
+* Directional Pad (D-pad): Similar to arrow keys on a keyboard, the D-pad on a gamepad can be used to move the player character in different directions.
+
+* Joystick: Some versions of Sokoban may support joystick input for character movement, providing analog control over the player character's motion.
+Buttons: Gamepad buttons can be mapped to actions such as pushing crates, undoing moves, or resetting the level.
+
+
 # Links
