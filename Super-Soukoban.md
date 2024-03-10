@@ -14,3 +14,7 @@ Management
 Q&A
 
 Art/Design
+
+# Group Photo
+
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/foto.jpg?raw=true)
