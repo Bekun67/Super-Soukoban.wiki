@@ -63,3 +63,8 @@ Here you can take a look at the tiles that we have talked about, and the ones th
 [Cover from HFS-DB](https://db.hfsplay.fr/files/2020/06/25/473aa874-b2f3-4df0-949b-5e385047801d_kJCnTuI.png)
 
 [Back-Cover from TheGamesDB](https://cdn.thegamesdb.net/images/original/boxart/back/27492-1.jpg)
+
+
+### Sprites and level art
+
+Everything in these pages was analyzed and exported through playing and taking screenshots of the playable version in browsers of the game, in [RetroGames](https://www.retrogames.cc/snes-games/super-soukoban-japan.html) once again.
