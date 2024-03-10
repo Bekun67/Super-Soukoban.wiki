@@ -101,6 +101,7 @@ The player must navigate through each level, pushing crates onto target location
 Crates can only be pushed, not pulled, and cannot be moved diagonally.
 Crates cannot be pushed into walls or other crates, as this would result in the crate becoming stuck and potentially blocking progress.
 Levels are completed when all crates have been successfully pushed onto target locations.
+The player may not surpass the limit of steps implied by each level. If the user does so the level will count as a loss and will be restarted.
 
 
 ### Controller Objects:
