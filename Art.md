@@ -31,7 +31,7 @@ The only official art that we have managed to find was the game's cover and back
 
 Due to the fact that all the levels stand out for using the same sprites, it is not possible to make an artistic study of each one of them, so those sprites that can be observed in each level will be commented on their own: 
 
-### The box
+### The boxes
 
 The box's sprite is one of only sprites (other than the player's) that show a change, changing color when the player places it on top of one of the pink dots. With a simple yet expressive design, the boxes are represented with bright colors and sharp outlines, making them easily distinguishable in the game environment. 
 
@@ -47,6 +47,11 @@ In the spritesheet there are 2 types of floors, the one that is used for the int
 
 This one is represented with an eye-catching color that stands out against the gray ground. 
 
+### Tilest spritesheet
+
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/tiles.png?raw=true)
+
+Here you can take a look at the tiles that we have talked about, and the ones that will be used in the game to create the levels. In the image you can see, respectively, a box, a piece of wall, a piece of wall shadowed (the black countourn is used in the bottom walls to create a distinction between the wall and the floor), the outer floor, the inside floor, a box that has already reached the goal and, lastly, the goal.
 
 
 # Links
