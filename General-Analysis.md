@@ -10,6 +10,11 @@
 
 # Genre
 
+### Genre:
+
+Puzzle
+
+
 ### Similar games
 
 * [Berusky](https://www.google.com/search?client=opera-gx&q=Berusky&sourceid=opera&ie=UTF-8&oe=UTF-8): Berusky is a puzzle game where players navigate through maze-like levels, pushing crates to designated spots while avoiding obstacles. Its core gameplay mechanics closely resemble those of Sokoban.
