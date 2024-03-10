@@ -18,3 +18,15 @@ Art/Design
 # Group Photo
 
 ![](https://github.com/Bekun67/Super-Soukoban/blob/main/foto.jpg?raw=true)
+
+# Sections Index
+
+General Analysis
+
+Design
+
+UI
+
+Audio
+
+Art
