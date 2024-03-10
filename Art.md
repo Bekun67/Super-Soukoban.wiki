@@ -54,7 +54,7 @@ Due to the fact that all the levels stand out for using the same sprites, it is 
 
 The box's sprite is one of only sprites (other than the player's) that show a change, changing color when the player places it on top of one of the pink dots. With a simple yet expressive design, the boxes are represented with bright colors and sharp outlines, making them easily distinguishable in the game environment. 
 
-* Walls
+* The walls
 
 These sprites also feature two variations; that of the walls that are used for the corners or sides and those that are used for the bottom and top. With clean lines and a basic color palette, these sprites create a sense of structure and solidity in the game environment. 
 
