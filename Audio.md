@@ -98,7 +98,7 @@ When you move across the different options inside a menu.
 [Transition SFX](https://github.com/Bekun67/Super-Soukoban/blob/main/Transition.wav):
 When you change screens, like entering a level or going back yo the menu.
 
-[Open Menu](https://github.com/Bekun67/Super-Soukoban/blob/main/Open-menu.wav)
+[Open Menu](https://github.com/Bekun67/Super-Soukoban/blob/main/Open-menu.wav):
 When you open the pause menu inside a level.
 
 
