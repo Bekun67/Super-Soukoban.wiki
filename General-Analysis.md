@@ -86,5 +86,5 @@ Super Sokoban is compatible with a variety of platforms, including desktop compu
 
 # History of the game
 
-## Links
+# Links
 
