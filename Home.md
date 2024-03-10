@@ -18,7 +18,7 @@ Art/Design
 
 # Group Photo
 
-![](https://github.com/Bekun67/Super-Soukoban/blob/main/la%20foto%20ahora%20si.png)
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/la%20foto%20def.png)
 
 # Sections Index
 
