@@ -35,18 +35,35 @@ The different levels consist of moving your characters in four different directi
 
 The first stage is pretty straightforward, you spawn in the upper part of the room and you have to move the boxes up. There is a sealed room in the bottom left part so you have to first push the box that is closing it up to move it up afterwards, and then rescue the box that was in the middle of the closed space. Lastly maneuver the box in the right avoiding the central brick block, which are not movable.
 
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/Captura%20de%20pantalla%202024-03-10%20165841.png?raw=true)
+
 The second stage is a little different, the reason being that you now spawn right next to the boxes. These ones block the entrance to the rest of the level, and you have to make your way pushing them into a single hallway in which the red dots are found. You have to push them one by one and there is a small space in the bottom left to maneuver and get in the right position to be able to push them into the hallway. The spaces are pretty slim so you have to think about your movements and how they could affect the other boxes.
+
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/Captura%20de%20pantalla%202024-03-10%20165823.png?raw=true)
+
 In the third stage you have to navigate a pretty small room, the smallest one yet, and it is really cramped, as you can find 5 boxes inside it. The limit of steps (we will explain this later on) is really low, added to the claustrophobic space makes this level much harder. One of the boxes starts off in the right place, but you will have to eventually move it to one of the sides to make room for the other boxes, creating a new and interesting mechanic. The rest of the boxes are spread out in the rest of the room and there is one even blocking your first step, so you are forced to move it to the right.
+
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/Captura%20de%20pantalla%202024-03-10%20165411.png?raw=true)
 
 Moving on to the fourth stage we have an unconventional grid in which you will learn a new strategy. You have to move the boxes in the bottom section of the room, and there is a narrow hallway on the upper part that is exclusive to the player. If you move a box inside that hallway you will push it to a corner and will not be able to move it anymore, leaving you softlocked and forcing you to restart. The strategy to beat this level is to push the boxes from the right side into the room where you spawn and then push them to the bottom, where the dots can be found, using the hallway to navigate and get on top of them. Otherwise there is no way of making them get down to the goal, so that's why we say that the top part of this level is practically for player usage only.
 
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/Captura%20de%20pantalla%202024-03-10%20165426.png?raw=true)
+
 Let’s talk about the fifth stage. This one features a weird layout, as the stage is basically one large room but there are small random bricks in the middle of it. You have to avoid these while moving the boxes, and also trying not to move them into the narrow sections of the level, in the same fashion of the fourth stage. For instance if you move the very first box that appears right next to you into the right passage you won’t be able to move it, forcing you to restart. That's why you have to be very cautious in how you move because of the weird layout.
+
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/Captura%20de%20pantalla%202024-03-10%20165447.png?raw=true)
 
 Up next we have the sixth stage. This stage’s room is pretty long horizontally and you have to move the different boxes to the left. It creates a cool gimmick in which some of them have to be pushed from the side and some from the top. Also one new strategy that appears here is having to think about the order in which you move the boxes. This level features 5 of them, a large quantity that we have not seen since the third one. Pushing the boxes in the wrong order will force them to stick together and reach the wall eventually, and you are not able to push two of them at the same time, forcing you to restart once again. You have to think about the correct order in which you’ll move the five of them.
 
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/Captura%20de%20pantalla%202024-03-10%20165501.png?raw=true)
+
 Nearly reaching the end we shall talk about the seventh stage. This one is pretty chill in comparison to the last few. The room is pretty large and doesn’t feature a single brick in the middle as an obstacle, most of the boxes start one single push away from the goal and there are not that many places that will force you to softlock. You just have to think a bit about the order in which you will move the five boxes and that’s it.
 
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/Captura%20de%20pantalla%202024-03-10%20165517.png?raw=true)
+
 Finally we have reached the eighth and final stage of our recreation of Soukoban. This one is, honestly, the more complex one up until now. The room is larger, giving you more space but creating more difficult strategies, as there are up to 4 different sections inside the same room created by the weird brick layout. There are 6 different boxes that you will need to sort, that being a new record, and you will not only have to think about which one you move first, you also have to plan out which rooms you will visit first, as if you choose incorrectly you will probably block your way into the other sections. In conclusion, it is a good example of a hard level in Super Soukoban, and a good last challenge to the player in our future recreation.
+
+![](https://github.com/Bekun67/Super-Soukoban/blob/main/Captura%20de%20pantalla%202024-03-10%20165533.png?raw=true)
 
 To sum up these eight levels are pretty varied and feature different mechanics that will create a variety of strategies to be used in a game that is as simple as pushing boxes. At the end of the day you can take any type of puzzle and make it as hard and complex as you want by arranging its pieces in different ways, and that’s what characterizes the levels of Super Soukoban, being simple in spirit but complex in practice. The levels only get more complex from here on and we will not take part in those ones, even though we suggest you to look them up and try them, as they end up using larger and larger rooms and up to dozens of boxes, creating a really complex puzzle that will give you headaches.
 
