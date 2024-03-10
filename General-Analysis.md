@@ -32,6 +32,30 @@
 
 These games are similar to Sokoban primarily because they involve grid-based movement, pushing objects to specific locations, and solving increasingly complex puzzles that require logical thinking and spatial reasoning.
 
+### Market Positioning
+
+* Awards: None
+
+* Achievements:
+
+Super Sokoban, while not necessarily a groundbreaking or revolutionary game in terms of technological advancements or industry-shifting innovations, did contribute to the puzzle game genre and left its mark on the gaming industry in several ways:
+
+1. 
+***
+Popularizing the Sokoban Gameplay: Super Sokoban helped popularize the Sokoban puzzle gameplay mechanics on the Super Nintendo Entertainment System (SNES) platform. The game introduced many players to the challenging yet addictive gameplay of pushing crates in a warehouse maze to solve puzzles.
+
+
+***
+Expanding Puzzle Game Offerings: The success of Super Sokoban on the SNES platform contributed to the diversity of puzzle games available to players during the early 1990s. Its popularity helped establish puzzle games as a staple genre in the gaming industry, alongside platformers, action games, and role-playing games.
+
+
+***
+Influence on Future Puzzle Games: Super Sokoban's influence can be seen in later puzzle games that adopted similar mechanics or were directly inspired by its gameplay. Many modern puzzle games, both indie and mainstream, draw inspiration from Sokoban-style puzzles, showcasing the lasting impact of the game on the puzzle game genre as a whole.
+
+
+***
+Cultural Impact: While not a blockbuster title, Super Sokoban has a dedicated fanbase and remains a nostalgic favorite for many gamers who grew up playing it. Its legacy lies in its ability to entertain and challenge players, leaving a lasting impression on those who experienced its puzzles and gameplay.
+
 
 # Technical profile
 
