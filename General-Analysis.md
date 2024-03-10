@@ -10,7 +10,7 @@
 
 # Genre
 
-### Genre:
+### Genre
 
 Puzzle
 
