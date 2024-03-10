@@ -1,0 +1,3 @@
+### Super Soukoban
+Super Soukoban is an engaging puzzle video game that challenges players with intricate warehouse scenarios. 
+Players navigate through a series of increasingly complex levels, pushing crates to designated locations while strategically planning each move to avoid getting stuck and surpassing the move limit. It has simple mechanics but they are explored and used to the uttermost level of complexity.
