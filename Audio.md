@@ -43,7 +43,7 @@ In the first levels and the easier ones you can hear the Physical Labor track, b
 
 Talking about sound effects again, we should cover the ones that are used inside levels. As we said before there is a transition sound effect once you enter the level, and the same one is used when you leave the level. This goes without distinguishing between the leave option that you choose, or even if you restart the level or keep playing. A new one, though, is played once you enter the pause menu, a sound effect that sounds like a cancellation, being somewhat similar to the windows sound effect when an error pops up. Going through the menu’s options also causes the same dinging sound effect that is used everywhere.
 
-[Open Menu](https://github.com/Bekun67/Super-Soukoban/blob/main/Open-menu.wav)
+[Open Menu SFX](https://github.com/Bekun67/Super-Soukoban/blob/main/Open-menu.wav)
 
 There is no other sound effect inside a level, like for example if you move or if you push a box. Nonetheless new tracks play once you either complete or lose in a level. These are actually new tunes that appear in the Original Soundtrack, so they are not sound effects even though they seem like in the beginning. 
 
